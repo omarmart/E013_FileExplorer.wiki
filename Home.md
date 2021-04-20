@@ -1,15 +1,15 @@
 Welcome to the E013_FileExplorer wiki!
 
--------------------------------------------------**MINIMO**
+**MINIMO**
 lista de carpetas + archivos
-poder dar doble click en cada carpeta y que muestrte el contenido
+poder dar doble click en cada carpeta y que muestre el contenido
 boton para carpeta superior
 
 
--------------------------------------------------**PLUS**
+**PLUS**
 +boton nueva carpeta
 
--------------------------------------------------**FUTURO**
+**FUTURO**
 al dar doble click a un fichero abrirlo con el programa que toca (en el registro viene)
 +panel de vista previa
 
