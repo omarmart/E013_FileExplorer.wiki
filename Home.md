@@ -14,6 +14,4 @@ al dar doble click a un fichero abrirlo con el programa que toca (en el registro
 +panel de vista previa
 
 
-TODO:
-1. Tests with JSwing
-2. Project diagram (try creately instead of drawerIO)
+TODO LIST: 
