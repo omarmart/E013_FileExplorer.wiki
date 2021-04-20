@@ -12,6 +12,3 @@ boton para carpeta superior
 **FUTURO**
 al dar doble click a un fichero abrirlo con el programa que toca (en el registro viene)
 +panel de vista previa
-
-
-TODO LIST: 
